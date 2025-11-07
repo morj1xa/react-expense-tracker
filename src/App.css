@@ -40,3 +40,28 @@
 .read-the-docs {
   color: #888;
 }
+
+.expense-form {
+  display: flex;
+  flex-direction: row;
+  
+}
+
+.expense-form .expense-input {
+  margin-bottom: 10px;
+  height: 30px;
+  font-size: 1rem;
+  padding-left: 5px;
+}
+
+.expense-container {
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+}
+
+.add-button {
+  background-color: white;
+  border: 1px solid gray;
+  margin-left: 10px;
+}
