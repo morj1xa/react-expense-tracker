@@ -11,7 +11,7 @@ function App() {
       const newExpense = {
         id: Date.now(),
         text: userInputText,
-        sum: userInputSum,
+        sum: +userInputSum,
         category: userInputCat
       }
       setExpenses([...expenses, newExpense]);

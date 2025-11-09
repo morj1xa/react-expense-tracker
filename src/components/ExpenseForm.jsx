@@ -10,7 +10,7 @@ export default function ExpenseForm({addExpense}) {
         if (!userInputText || !userInputSum) return;
         addExpense(userInputText,userInputSum,userInputCat);
         setUserInputText('');
-        setUserInputSum('');
+        setUserInputSum("");
         setUserInputCat("food")
     }
 
