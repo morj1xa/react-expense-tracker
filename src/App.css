@@ -44,7 +44,6 @@
 .expense-form {
   display: flex;
   flex-direction: row;
-  
 }
 
 .expense-form .expense-input {
@@ -69,8 +68,14 @@
 .expense-card {
   border: 1px solid black;
   margin-top: 20px;
+  width: 335px;
 }
 
 .expense-card:hover {
   border-color: blue;
+}
+
+.expense-list {
+  display: flex;
+  justify-content: space-between;
 }

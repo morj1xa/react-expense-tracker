@@ -39,9 +39,11 @@ function App() {
     <>
       <h1>👋 Hi! I'm your financial helper</h1>
       <ExpenseForm addExpense={addExpense} />
-      {expenses.map((expense) => (
-        <ExpenseCard key={expense.id} expense={expense} />
-      ))}
+      <div className="expense-list">
+        {expenses.map((expense) => (
+          <ExpenseCard key={expense.id} expense={expense} />
+        ))}
+      </div>
       <p>Total: {totalSum.toFixed(2)}$</p>
     </>
   );
